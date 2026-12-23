@@ -1,4 +1,15 @@
-# Being Marwadi Simulator
+# Paisa Ghumao, Dhanda Banao
+
+The default is the kirana shop game. Play five independent practice deals or skip to the first five-day challenge. Tea costs ₹60 per pack; sell for ₹100 now or ₹120 in two days. Pay ₹20 at every close before the next morning's payments. Only cash in the till counts towards the day-five target.
+
+1. Run the shop: start with ₹160 and aim for ₹450. Win to advance.
+2. Festival rush: start fresh with ₹300 and aim for ₹600. The supplier closes on day three, when customers want three packs. Save stock in advance.
+
+Link directly to a practice deal with `/?practice=2` or a challenge with `/?challenge=2` (both numbered from 1).
+
+The game and original calculator keep their state when switching modes in a tab. Reloading starts over. Link to `/#legacy` for the original calculator or `/#game` for the shop. Only Legacy loads the charts.
+
+## Legacy · Being Marwadi Simulator
 
 Being Marwadi Simulator is a learning-first business simulator built on a `₹100/yr` revenue base. It helps students understand whether a business is rotating money well, trapping cash, or getting funded by suppliers.
 
